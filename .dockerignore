@@ -1,0 +1,32 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Gradle
+.gradle
+build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea
+.vscode
+*.iml
+*.iws
+*.ipr
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Test and local development files
+src/test/
